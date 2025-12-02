@@ -59,6 +59,7 @@ Hesaplanan skor:
 ```text
 Skor = Verimlilik × 2 − Maliyet − Risk
 
+```
 ## 🖼 Görseller
 
 ### Colorful Task Board
